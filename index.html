@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-color: rgb(255,255,255);
+        }
+        #roxo{
+            background-color: rgb(106, 41, 93);
+            width:100%;
+            height:1%;
+            
+}
+
+        h2{
+            color:white;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+        }
+        #menus{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+        }
+     
+        #menus h2:hover{
+            cursor: pointer;
+            text-decoration: underline;
+        }
+    
+        footer{
+            background-color: rgb(164, 54, 133);
+            width:100%;
+            height: 10%;
+            padding:30px;
+            display: flex;
+            gap: 40px;
+            position: fixed;
+            bottom:0;
+            left:0;
+            align-items: center;
+
+        }
+        footer img{
+            height: 70px;
+            width:auto; 
+            margin-left: 15px; 
+          }
+          :link{
+            text-decoration: none;
+          }
+        .missoes{
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap:90px;
+            margin:30px;
+            min-height: 50vh;
+        }
+        .card img{
+            height:150px;
+            width:150px;
+        }
+
+        .card{
+            background-color: rgb(230, 119, 198);
+            border-radius: 20px;
+            border:8px dashed rgb(106, 41, 93);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 200px;
+            height:200px;
+            gap:80px;
+            transition: 0.2s;
+        }
+        .card:hover{
+            cursor: pointer;
+            transform: scale(0.9);
+        }
+    #intro{
+        margin-top: 50px;
+        margin-left: 50px;
+        }
+      #intro h1{
+        color:rgb(164, 54, 133);
+        font-family: sans-serif;
+        margin:10px;
+      }
+      #intro p{
+        color: black;
+        font-family: sans-serif;
+        margin:10px;
+        
+
+      }
+    </style>
+</head>
+<body>
+    <div id="roxo">
+        <div id="menus">
+            <h1>πixel</h1>
+
+           <a href="index.html"> <h2>Início</h2></a>
+            <a href="mami.html"><h2>O que é MAMI?</h2></a>
+            <a href="prof.html"><h2>Professores</h2></a>
+        </div>
+    </div>
+<div id="intro">
+    <h1>Bem vindo!</h1>
+    <p>Abaixo você encontrará missões para cumprir, ao final terá o seu próprio jogo interativo!</p>
+</div>
+<div class="missoes">
+    
+    <a href="missao1.html"><div class="card">
+        <img src="um.webp">
+    </div>
+    </a>
+    <a href="missao2.html"><div class="card">
+        <img src="dois.webp">
+    </div>
+    </a>
+    <a href="missao3.html"><div class="card">
+        <img src="tres.webp">
+    </div>
+    </a>
+</div>
+    </div>
+    <footer id="baixo">
+        <img src="logo.png">
+        <img src="positiva.png">
+    </footer>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            background-color: rgb(255,255,255);
+        }
+        #roxo{
+            background-color: rgb(106, 41, 93);
+            width:100%;
+            height:1%;
+            
+        }
+        h2{
+            color:white;
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+            margin:0;
+        }
+        #menus{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: white;
+        }
+     
+        #menus h2:hover{
+            cursor: pointer;
+            text-decoration: underline;
+        }
+    
+        footer{
+            background-color: rgb(164, 54, 133);
+            width:100%;
+            height: 10%;
+            padding:30px;
+            display: flex;
+            gap: 40px;
+            position: fixed;
+            bottom:0;
+            left:0;
+            align-items: center;
+
+        }
+        footer img{
+            height: 70px;
+            width:auto; 
+            margin-left: 15px; 
+          }
+          :link{
+            text-decoration: none;
+          }
+          #titulo{
+            font-family: sans-serif;
+            color:rgb(164, 54, 133);
+            margin-left: 150px ;
+          }
+          #profes{
+            display: flex;
+            flex-direction: column;
+            gap:30px;
+            margin-left: 150px;
+          }
+          
+          .professor{
+            display: flex;
+          }  
+          .professor img{
+            width: 150px;
+            height:200px;
+          }  
+          .professor h2{
+            color:black;
+            font-family: "Trebuchet MS", sans-serif;
+          }   
+           .infos{
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            justify-content: center;
+            margin-left: 15px;
+          }
+          .infos a{
+            color:rgb(106, 41, 93);;
+          }
+    </style>
+</head>
+<body>
+    <div id="roxo">
+        <div id="menus">
+            <h1>πixel</h1>
+
+            <a href="index.html"><h2>Início</h2></a>
+            <a href="mami.html"><h2>O que é MAMI?</h2></a>
+            <a href="prof.html"><h2>Professores</h2></a>
+        </div>
+    </div>
+       <div id="titulo">
+    <h4>Início >> Professores</h4>
+    </div>
+    <div id="profes">
+      <div class="professor">
+        <img src="clecle.png">
+        <div class="infos">
+        <h2><b>Professor:</b>Clemilson Costa</h2>
+        <h2><b>Email:</b>clemilson.santos@virtual.ufc.br</h2>
+        <h2><b>Currículo Lattes:</b><a href="http://lattes.cnpq.br/9671291450823171"><u>Clique aqui</u></a></h2>
+        </div>
+        </div>
+        <div class="professor"> 
+        <img src="mama.png">
+        <div class="infos">
+        <h2><b>Professora:</b>Mara Bonates</h2>
+        <h2><b>Email:</b>marabonates@virtual.ufc.br</h2>
+        <h2><b>Currículo Lattes:</b><a href="http://lattes.cnpq.br/6695871479363040"><u>Clique aqui</u></a></h2>
+        </div>
+        </div>
+    </div>
+    <footer id="baixo">
+        <img src="logo.png">
+        <img src="positiva.png">
+    </footer>
+</body>
+</html>
